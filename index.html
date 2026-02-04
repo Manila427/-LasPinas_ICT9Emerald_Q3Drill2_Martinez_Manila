@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 DRILL 2</title>
+</head>
+<style>
+
+     .container{
+            height:230px;
+            max-width:50%;
+            background-color:pink;
+            text-align:center;
+            font-family:  Consolas;
+            border-radius: 20px;
+            padding: 10px;
+            margin-top: 150px;
+            border: 2px dotted rgb(94, 34, 86);
+
+         }
+         h1{
+            border:2px dotted rgb(86, 67, 54);
+            background-color: rgba(255, 210, 236, 0.47);
+            border-radius: 20px;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+         }
+
+
+    body {
+        font-family: Arial, Arial, Helvetica, sans-serif;
+        background: #ffcfee;
+        display: flex;
+        justify-content: center;
+        height:100vh;
+        align-items: center;
+        margin: 0;
+    }
+
+    form {
+        background: #fff2df;
+        padding: 30px 25px;
+        border-radius: 10px;
+        width: 320px;
+    }
+    label{
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+    }
+    .form-control{
+        width:100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius:6px;
+        box-sizing:border-box;
+    }
+
+    button{
+        width:1005;
+        padding:12px;
+        border-radius: 6px;
+        background: rgb(135, 104, 90);
+        color: rgb(255, 255, 255);
+        font-size:16px;
+        cursor: pointer;
+       
+    }
+
+    #result{
+        margin-top:20px;
+        font-weight: bold;
+        text-align: center;
+        color:rgb(115, 86, 69);
+        border-radius: 6px;
+        background-color: rgb(250, 218, 229);
+
+
+    }
+   
+
+</style>
+
+</html>
+<body>
+    <script>
+        function emeraldplus() {
+            let em1 =document.getElementById('num1').value;
+            let em2 =document.getElementById('num2').value;
+            let ops=Number(em1) - Number(em2);
+            
+      window.alert ("the difference of the two numbers is " + ops);
+      document.getElementById('result').innerHTML ="the difference of the two numbers is:" + ops;
+        }
+    </script>
+    
+
+
+    <form>
+        <h1 style="color: #60443c;"> Basic Calculator version 2.0</h1>
+        <label> Enter 1st Number:</label>
+        <input type="number" class="form-control" id="num1"placeholder="input any number from 1 to 100" name="">
+
+         <label> Enter 2nd Number:</label>
+        <input type="number" class="form-control" id="num2"placeholder="input any decimal number from 0" name="">
+        
+        <br>
+
+        <button type="button" class="btn btn-success" onclick="emeraldplus()"> Click for Answer</button>
+  
+        
+    </form>
+            </body>
